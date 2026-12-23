@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html >
+<head>
+     <title>Document</title>
+</head>
+<body>
+    <h2> Student Registration Form</h2>
+    
+    <form>
+     <!------student Name------>
+     <label>Student Name:</label>
+     <input type="studentname" placeholder="Enter your Name">
+     <br><br>
+
+ <!------Email------>
+     <label>Email:</label>
+     <input type="email" placeholder="Enter your Email">
+     <br><br>
+
+     <!------Password------>
+      <label>Password:</label>
+     <input type="password" placeholder="Enter your Password">
+     <br><br>
+
+ <!------Mobile Number------>
+ <label>Mobile Number:</label>
+     <input type="tel" placeholder="Enter your Mobile number">
+     <br><br>
+
+    <!------Age------>
+     <label>Age:</label>
+     <input type="number" name="age" min="18" max="60">
+     <br><br>
+
+ <!-----Date of birth------>
+ <label>Date of Birth:</label>
+     <input type="data" name="dob">
+     <br><br>
+
+  <!-----Gender------>
+  <label>Gender:</label>
+     <input type="radio" name="gender" value="male">Male
+     <input type="radio" name="gender" value="female">Female
+      <input type="radio" name="gender" value="others">Others
+    <br><br>
+
+    <!-----Course------>
+    <label>Course:</label>
+      <select name="course" required>
+          <option value="">--select course--</option>
+          <option value="python">Python</option>
+          <option value="java">java</option>
+          <option value="Data science">Data Science</option>
+          <option value="Data analyst">Data Analyst</option>
+          <option value="Data science">Data Science</option>
+      </select>
+    <br><br>
+
+
+    <!-----skill------>
+<label> Select skill:</label>
+     <input type="checkbox" name="skill" value="python">Python
+     <input type="checkbox" name="skill" value="java">Java
+      <input type="checkbox" name="skill" value="html">Html
+    <br><br>
+
+
+  <!-----address------>
+ <label>address:</label>
+ <br>
+ <textarea name="address" rows="4" cols="30" placeholder="Enter your Address"></textarea>
+ <br><br>
+
+
+ <!-----upload photo------>
+ <label>Upload Photo:</label>
+     <input type="file" name="photo" accepts="image/*">
+<br><br>
+
+<!-----webistes------>
+<label>Personal webistes:</label>
+<input type="url" name="website" placeholder="Enter your website">
+<br><br>
+
+<!------preferred Time------>
+<label>Preferred Time:</label>
+<input type="time" name="classtime">
+<br><br>
+
+<!------Months------>
+<label>Months:</label>
+<input type="month" name="Addmission Month">
+<br><br>
+
+<!------range------>
+<label>Course Interest Level:</label>
+<input type="range" name="interest" min="0" max="100">
+<br><br>
+
+ <!------search------>
+<label>Search:</label>
+<input type="search" name="search" placeholder="search course">
+<br><br>
+
+
+ <!------Hidden------>
+ <input type="hidden" name="formtype" value="student registration">
+
+<!------term and condition------>
+<input type="checkbox" name="terms" value="accept" required>
+I accept the term and conditions
+<br><br>
+
+ <!------range------>
+<input type="submit" value="Register">
+<input type="reset" value="clear">
+<input type="button" value="click me" onclick="alert('welcome to student !')">
+ 
+    </form>
+     
+    
+</body>
+</html>
